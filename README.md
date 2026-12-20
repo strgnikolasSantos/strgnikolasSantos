@@ -12,8 +12,10 @@ Trabalho como Assistente de TI no Grupo ADN, onde desenvolvo um plugin para o GL
 - Funciona sem internet na loja, com impressão térmica (ESC/POS) e backup automático.
 - Site de pedidos online integrado ao caixa, com Pix pelo Mercado Pago.
 
-**PDV:** C#, ASP.NET Core MVC, Dapper, SQLite e xUnit
-**Site de pedidos:** Node.js, Express e JavaScript
+Tecnologias:
+
+- **PDV:** C#, ASP.NET Core MVC, Dapper, SQLite e xUnit
+- **Site de pedidos:** Node.js, Express e JavaScript
 
 ### [BarberHub](https://barberhub.devfrontier.online/): agendamento online para barbearias
 
@@ -21,9 +23,11 @@ Trabalho como Assistente de TI no Grupo ADN, onde desenvolvo um plugin para o GL
 - O painel administrativo reúne barbeiros, serviços, agendamentos e relatórios.
 - Roda em uma VPS com Docker, com backup diário do banco.
 
-**Front-end:** React, TypeScript, Vite e styled-components
-**Back-end:** Node.js, Express, Prisma e MySQL
-**Testes:** Vitest e Testing Library
+Tecnologias:
+
+- **Front-end:** React, TypeScript, Vite e styled-components
+- **Back-end:** Node.js, Express, Prisma e MySQL
+- **Testes:** Vitest e Testing Library
 
 O código dos dois é privado, porque são produtos comerciais. Posso mostrar a arquitetura e trechos do código em uma conversa.
 
