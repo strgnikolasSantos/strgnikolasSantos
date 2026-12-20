@@ -1,16 +1,43 @@
-## Hi there 👋
+# Nikolas Santos
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=strgnikolasSantos&show_icons=true&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=strgnikolasSantos&layout=compact&theme=radical)](https://github.com/strgnikolasSantos/github-readme-stats)
-## 🔥 Skills
-<!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Programming Languages</h3>
-    <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-   <img align="center" alt="Gaba-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-    <img align="center" alt="Gaba-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-    <img align="center" alt="Gaba-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  </div>
+Desenvolvedor full stack em São Carlos, SP. Crio sistemas do banco de dados à tela e cuido também da implantação, do suporte e das atualizações. Hoje tenho dois em produção.
+
+Trabalho como Assistente de TI no Grupo ADN, onde desenvolvo um plugin para o GLPI e automatizo rotinas, e faço projetos como freelancer.
+
+## Sistemas em produção
+
+### [Sabor.ia](https://sabor.ia.devfrontier.online/): PDV e gestão para restaurantes
+
+- Balcão, mesas, cozinha, entregas e fechamento de caixa em um só sistema.
+- Funciona sem internet na loja, com impressão térmica (ESC/POS) e backup automático.
+- Site de pedidos online integrado ao caixa, com Pix pelo Mercado Pago.
+
+**PDV:** C#, ASP.NET Core MVC, Dapper, SQLite e xUnit
+**Site de pedidos:** Node.js, Express e JavaScript
+
+### [BarberHub](https://barberhub.devfrontier.online/): agendamento online para barbearias
+
+- O cliente encontra a barbearia e agenda pelo site.
+- O painel administrativo reúne barbeiros, serviços, agendamentos e relatórios.
+- Roda em uma VPS com Docker, com backup diário do banco.
+
+**Front-end:** React, TypeScript, Vite e styled-components
+**Back-end:** Node.js, Express, Prisma e MySQL
+**Testes:** Vitest e Testing Library
+
+O código dos dois é privado, porque são produtos comerciais. Posso mostrar a arquitetura e trechos do código em uma conversa.
+
+## Tecnologias
+
+| Área | O que uso |
+|---|---|
+| Back-end | C#, ASP.NET Core, Node.js, Express, PHP |
+| Front-end | React, TypeScript, JavaScript, HTML, CSS |
+| Dados | SQL, MySQL, SQLite, Prisma, Dapper |
+| Infraestrutura | Docker, GitHub Actions, Linux (Ubuntu), AWS |
+
+## Contato
+
+Estou aberto a conversas sobre vagas de desenvolvimento full stack, back-end ou front-end.
+
+[LinkedIn](https://www.linkedin.com/in/nikolas-santos-ti/)
