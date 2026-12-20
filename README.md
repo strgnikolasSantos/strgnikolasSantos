@@ -17,6 +17,8 @@ Tecnologias:
 - **PDV:** C#, ASP.NET Core MVC, Dapper, SQLite e xUnit
 - **Site de pedidos:** Node.js, Express e JavaScript
 
+[Ver telas e arquitetura do Sabor.ia](https://github.com/strgnikolasSantos/sabor-ia)
+
 ### [BarberHub](https://barberhub.devfrontier.online/): agendamento online para barbearias
 
 - O cliente encontra a barbearia e agenda pelo site.
@@ -29,7 +31,9 @@ Tecnologias:
 - **Back-end:** Node.js, Express, Prisma e MySQL
 - **Testes:** Vitest e Testing Library
 
-O código dos dois é privado, porque são produtos comerciais. Posso mostrar a arquitetura e trechos do código em uma conversa.
+[Ver telas e arquitetura do BarberHub](https://github.com/strgnikolasSantos/barberhub)
+
+O código dos dois é privado, porque são produtos comerciais. Os links acima mostram as telas e a arquitetura, e posso apresentar trechos do código em uma conversa.
 
 ## Tecnologias
 
